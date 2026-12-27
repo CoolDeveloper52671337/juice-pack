@@ -1,0 +1,63 @@
+# >>> ecosystem
+# --- общий .gitignore экосистемы: секреты, сборки, тяжёлое восстановимое ---
+# секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+profiles.json
+local.properties
+# базы и пользовательские данные
+*.sqlite3
+*.sqlite
+*.db
+*.db-journal
+# зависимости и сборки
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+target/
+dist/
+dist-next/
+build/
+build-next/
+bin/Debug/
+bin/Release/
+obj/
+.gradle/
+.kotlin/
+.idea/
+.vs/
+.cache/
+*.log
+# готовые программы и архивы версий (история теперь в git)
+*.exe
+*.msi
+*.apk
+*.aab
+*.dll
+*.pyd
+Версии/
+Готовые версии/
+Резервные копии/
+# профили браузера/WebView
+EBWebView/
+window-profile*/
+# временные папки ИИ и тестовые данные с паролями
+_claude_tmp/
+claude_tmp/
+*.dpapi
+*.known_hosts
+# мусор Windows
+Thumbs.db
+desktop.ini
+# <<< ecosystem
